@@ -1,1 +1,9 @@
-基本目标：识别红绿黄灯和数字（注意：数字显示为红色）
+num_vision Project based on MaixCDK
+====
+
+
+
+
+
+This is a project based on MaixCDK, build method please visit [MaixCDK](https://github.com/sipeed/MaixCDK)
+
