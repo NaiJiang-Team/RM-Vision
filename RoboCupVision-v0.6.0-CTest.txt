@@ -1,0 +1,70 @@
+Internal ctest changing into directory: /home/luokong/RobocupVision/lesson01-integrated-v060/build-v060-distribution-4arRoT/RoboCupVision-v0.6.0/build-v060
+Test project /home/luokong/RobocupVision/lesson01-integrated-v060/build-v060-distribution-4arRoT/RoboCupVision-v0.6.0/build-v060
+      Start  1: lesson08_video_frames
+      Start  2: lesson08_camera_input
+      Start  3: lesson08_tracking_fixed
+      Start  4: lesson08_tracking_move
+ 1/32 Test  #1: lesson08_video_frames ............   Passed    0.95 sec
+      Start  5: lesson08_tracking_rotate
+ 2/32 Test  #4: lesson08_tracking_move ...........   Passed    1.25 sec
+      Start  6: lesson08_tracking_occlusion
+ 3/32 Test  #3: lesson08_tracking_fixed ..........   Passed    1.26 sec
+      Start  7: lesson08_tracking_edge
+ 4/32 Test  #5: lesson08_tracking_rotate .........   Passed    0.94 sec
+      Start  8: lesson07_stages
+ 5/32 Test  #8: lesson07_stages ..................   Passed    0.11 sec
+      Start  9: lesson07_samples
+ 6/32 Test  #6: lesson08_tracking_occlusion ......   Passed    0.99 sec
+      Start 10: lesson07_routes
+ 7/32 Test  #7: lesson08_tracking_edge ...........   Passed    0.99 sec
+      Start 11: lesson07_stability
+ 8/32 Test  #9: lesson07_samples .................   Passed    0.29 sec
+      Start 12: lesson07_boundaries
+ 9/32 Test #10: lesson07_routes ..................   Passed    0.20 sec
+      Start 13: lesson07_junction
+10/32 Test #12: lesson07_boundaries ..............   Passed    0.23 sec
+      Start 14: lesson07_defaults
+11/32 Test #11: lesson07_stability ...............   Passed    0.56 sec
+      Start 15: lesson07_bad_input
+12/32 Test #13: lesson07_junction ................   Passed    0.41 sec
+      Start 16: lesson07_video
+13/32 Test #14: lesson07_defaults ................   Passed    0.36 sec
+      Start 17: lesson07_pty_accept
+14/32 Test #16: lesson07_video ...................   Passed    0.15 sec
+      Start 18: lesson07_pty_hold
+15/32 Test #15: lesson07_bad_input ...............   Passed    0.28 sec
+      Start 19: lesson07_pty_failure
+16/32 Test #17: lesson07_pty_accept ..............   Passed    0.94 sec
+      Start 20: lesson07_legacy_loopback
+17/32 Test #18: lesson07_pty_hold ................   Passed    0.98 sec
+      Start 21: lesson07_preflight
+18/32 Test #21: lesson07_preflight ...............   Passed    1.20 sec
+      Start 22: vision_uart_pty
+19/32 Test #19: lesson07_pty_failure .............   Passed    2.33 sec
+      Start 23: mvp_route
+20/32 Test #23: mvp_route ........................   Passed    0.06 sec
+      Start 24: mvp_light
+21/32 Test #24: mvp_light ........................   Passed    0.00 sec
+      Start 25: mvp_end_to_end
+22/32 Test #25: mvp_end_to_end ...................   Passed    0.74 sec
+      Start 26: mvp_dual_replay
+23/32 Test #26: mvp_dual_replay ..................   Passed    0.90 sec
+      Start 27: mvp_dual_replay_blue_core
+24/32 Test #22: vision_uart_pty ..................   Passed    2.53 sec
+      Start 28: mvp_dashboard_replay
+25/32 Test #27: mvp_dual_replay_blue_core ........   Passed    0.88 sec
+      Start 29: mvp_managed_camera
+26/32 Test #29: mvp_managed_camera ...............   Passed    0.58 sec
+      Start 30: mvp_competition_tracking
+27/32 Test #30: mvp_competition_tracking .........   Passed    0.38 sec
+      Start 31: mvp_rtsp_reconnect
+28/32 Test #28: mvp_dashboard_replay .............   Passed    1.84 sec
+      Start 32: mvp_light_tracking
+29/32 Test #32: mvp_light_tracking ...............   Passed    0.01 sec
+30/32 Test  #2: lesson08_camera_input ............   Passed    9.72 sec
+31/32 Test #20: lesson07_legacy_loopback .........   Passed    8.05 sec
+32/32 Test #31: mvp_rtsp_reconnect ...............   Passed    9.31 sec
+
+100% tests passed, 0 tests failed out of 32
+
+Total Test time (real) =  18.28 sec
