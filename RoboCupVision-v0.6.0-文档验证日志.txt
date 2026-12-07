@@ -1,9 +1,0 @@
-PASS: paths and Bash syntax in 10 documents
-PASS: ./start_vision.sh --probe 5
-PASS: ffprobe on the loopback RTSP stream
-PASS: ffmpeg on the loopback RTSP stream
-PASS: --rtsp --mode both --show decoded frames and exited
-PASS: --rtsp --mode digit --show decoded frames and exited
-PASS: --rtsp --mode light --show decoded frames and exited
-PASS: --rtsp --mode both --headless decoded frames and exited
-PASS: documented calibration command opens GUI and receives a decoded frame
